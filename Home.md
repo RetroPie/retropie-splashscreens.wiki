@@ -1,6 +1,6 @@
 Welcome to the retropie-splashscreens wiki!
 
-This shows all the splashscreens available in order:
+This shows all the splashscreens available in order of folder name:
 
 <table style="width:100%">
 <tr>
