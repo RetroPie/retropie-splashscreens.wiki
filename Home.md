@@ -7,52 +7,134 @@ This shows all the splashscreens available in order:
   <th>8-bit-dragonberry</td>
   <th>8-bit-mushwhite</td>
   <th>arcade-station</td>
-  <th>blurryblueretropie</td>
 </tr>
 <tr>
   <td><img src="https://raw.githubusercontent.com/RetroPie/retropie-splashscreens/master/8-bit-dragonberry/8bit-dragonberry.png" width="250"></td> 
   <td><img src="https://raw.githubusercontent.com/RetroPie/retropie-splashscreens/master/8-bit-mushwhite/8bitmushwhite.png" width="250"></td> 
   <td><img src="https://raw.githubusercontent.com/RetroPie/retropie-splashscreens/master/arcade-station/arcade-station.png" width="250"></td> 
-  <td><img src="https://raw.githubusercontent.com/RetroPie/retropie-splashscreens/master/blurryblueretropie/splashscreen.png" width="250"></td>
   </tr>
 </table>
 
 <table style="width:100%">
 <tr>
+  <th>blurryblueretropie</td>
   <th>bmoface</td>
   <th>bullet-bill</td>
-  <th>console-stripe</td>
 </tr>
 <tr>
+  <td><img src="https://raw.githubusercontent.com/RetroPie/retropie-splashscreens/master/blurryblueretropie/splashscreen.png" width="250"></td>
   <td><img src="https://raw.githubusercontent.com/RetroPie/retropie-splashscreens/master/bmoface/bmoface.jpg" width="250"></td> 
   <td><img src="https://raw.githubusercontent.com/RetroPie/retropie-splashscreens/master/bullet-bill/shawnsplashscreen.png" width="250"></td> 
-  <td><img src="https://raw.githubusercontent.com/RetroPie/retropie-splashscreens/master/console-stripe/consolestripe3.png" width="250"></td> 
   </tr>
 </table>
 
-<img src="https://raw.githubusercontent.com/RetroPie/retropie-splashscreens/master/control-it/control_it.png" width="250">
-<img src="https://raw.githubusercontent.com/RetroPie/retropie-splashscreens/master/controller/retroPie_splashscreen_8.png" width="250">
-<img src="https://raw.githubusercontent.com/RetroPie/retropie-splashscreens/master/dark-grey/splash-greydrkgrey-roquen.png" width="250">
-<img src="https://raw.githubusercontent.com/RetroPie/retropie-splashscreens/master/dpad/2e2eded.png" width="250">
-<img src="https://raw.githubusercontent.com/RetroPie/retropie-splashscreens/master/eightBitlooking/2ps1654.png" width="250">
-<img src="https://raw.githubusercontent.com/RetroPie/retropie-splashscreens/master/evolution/evolution.jpg" width="250">
-<img src="https://raw.githubusercontent.com/RetroPie/retropie-splashscreens/master/evolution/image.jpg" width="250">
-<img src="https://raw.githubusercontent.com/RetroPie/retropie-splashscreens/master/far-cry/Far-Cry-Theme.png" width="250">
-<img src="https://raw.githubusercontent.com/RetroPie/retropie-splashscreens/master/go-to-10/goto10.png" width="250">
-<img src="https://raw.githubusercontent.com/RetroPie/retropie-splashscreens/master/itcrowd/ITCrowd_Splashscreen_HD.png" width="250">
-<img src="https://raw.githubusercontent.com/RetroPie/retropie-splashscreens/master/load/loadquotesquotes.png" width="250">
-<img src="https://raw.githubusercontent.com/RetroPie/retropie-splashscreens/master/mac/splash-mac.jpg" width="250">
-<img src="https://raw.githubusercontent.com/RetroPie/retropie-splashscreens/master/mushberry-splatter-blue/Splashscreen_MushberrySplatter_Abstract.jpg" width="250">
-<img src="https://raw.githubusercontent.com/RetroPie/retropie-splashscreens/master/mushberry-splatter-burgundy/Splashscreen_MushberrySplatter_Burgundy.jpg" width="250">
-<img src="https://raw.githubusercontent.com/RetroPie/retropie-splashscreens/master/mushberry-splatter-green/Splashscreen_MushberrySplatter_Forest.jpg" width="250">
-<img src="https://raw.githubusercontent.com/RetroPie/retropie-splashscreens/master/mushberry/Mushberry_Splashscreen_HD.png" width="250">
-<img src="https://raw.githubusercontent.com/RetroPie/retropie-splashscreens/master/mushberrytendo/Musberrytendo.png" width="250">
-<img src="https://raw.githubusercontent.com/RetroPie/retropie-splashscreens/master/mushberryTwo/splashscreen-mushberry-2.png" width="250">
-<img src="https://raw.githubusercontent.com/RetroPie/retropie-splashscreens/master/mysplashscreen/splash.png" width="250">
-<img src="https://raw.githubusercontent.com/RetroPie/retropie-splashscreens/master/old-school-lcd/old-school-lcd.png" width="250">
-<img src="https://raw.githubusercontent.com/RetroPie/retropie-splashscreens/master/oldschool/retropie.png" width="250">
-<img src="https://raw.githubusercontent.com/RetroPie/retropie-splashscreens/master/oldschoolretropie/splash1.png" width="250">
-<img src="https://raw.githubusercontent.com/RetroPie/retropie-splashscreens/master/piinvaders/PieInvaders.png" width="250">
+<table style="width:100%">
+<tr>
+  <th>console-stripe</td>
+  <th>control-it</td>
+  <th>controller</td>
+</tr>
+<tr>
+  <td><img src="https://raw.githubusercontent.com/RetroPie/retropie-splashscreens/master/console-stripe/consolestripe3.png" width="250"></td> 
+  <td><img src="https://raw.githubusercontent.com/RetroPie/retropie-splashscreens/master/control-it/control_it.png" width="250"></td> 
+  <td><img src="https://raw.githubusercontent.com/RetroPie/retropie-splashscreens/master/controller/retroPie_splashscreen_8.png" width="250"></td> 
+  </tr>
+</table>
+
+<table style="width:100%">
+<tr>
+  <th>dark-grey</td>
+  <th>dpad</td>
+  <th>eightBitlooking</td>
+</tr>
+<tr>
+  <td><img src="https://raw.githubusercontent.com/RetroPie/retropie-splashscreens/master/dark-grey/splash-greydrkgrey-roquen.png" width="250"></td> 
+  <td><img src="https://raw.githubusercontent.com/RetroPie/retropie-splashscreens/master/dpad/2e2eded.png" width="250"></td> 
+  <td><img src="https://raw.githubusercontent.com/RetroPie/retropie-splashscreens/master/eightBitlooking/2ps1654.png" width="250"></td> 
+  </tr>
+</table>
+
+<table style="width:100%">
+<tr>
+  <th>evolution</td>
+  <th>evolution</td>
+  <th>far-cry</td>
+</tr>
+<tr>
+  <td><img src="https://raw.githubusercontent.com/RetroPie/retropie-splashscreens/master/evolution/evolution.jpg" width="250"></td> 
+  <td><img src="https://raw.githubusercontent.com/RetroPie/retropie-splashscreens/master/evolution/image.jpg" width="250"></td> 
+  <td><img src="https://raw.githubusercontent.com/RetroPie/retropie-splashscreens/master/far-cry/Far-Cry-Theme.png" width="250"></td> 
+  </tr>
+</table>
+
+<table style="width:100%">
+<tr>
+  <th>go-to-10</td>
+  <th>itcrowd</td>
+  <th>load</td>
+</tr>
+<tr>
+  <td><img src="https://raw.githubusercontent.com/RetroPie/retropie-splashscreens/master/go-to-10/goto10.png" width="250"></td> 
+  <td><img src="https://raw.githubusercontent.com/RetroPie/retropie-splashscreens/master/itcrowd/ITCrowd_Splashscreen_HD.png" width="250"></td> 
+  <td><img src="https://raw.githubusercontent.com/RetroPie/retropie-splashscreens/master/load/loadquotesquotes.png" width="250"></td> 
+  </tr>
+</table>
+
+<table style="width:100%">
+<tr>
+  <th>mac</td>
+  <th>mushberry-splatter-blue</td>
+  <th>mushberry-splatter-burgundy</td>
+</tr>
+<tr>
+  <td><img src="https://raw.githubusercontent.com/RetroPie/retropie-splashscreens/master/mac/splash-mac.jpg" width="250"></td> 
+  <td><img src="https://raw.githubusercontent.com/RetroPie/retropie-splashscreens/master/mushberry-splatter-blue/Splashscreen_MushberrySplatter_Abstract.jpg" width="250"></td> 
+  <td><img src="https://raw.githubusercontent.com/RetroPie/retropie-splashscreens/master/mushberry-splatter-burgundy/Splashscreen_MushberrySplatter_Burgundy.jpg" width="250"></td> 
+  </tr>
+</table>
+
+<table style="width:100%">
+<tr>
+  <th>mushberry-splatter-green</td>
+  <th>mushberry</td>
+  <th>mushberrytendo</td>
+</tr>
+<tr>
+  <td><img src="https://raw.githubusercontent.com/RetroPie/retropie-splashscreens/master/mushberry-splatter-green/Splashscreen_MushberrySplatter_Forest.jpg" width="250"></td> 
+  <td><img src="https://raw.githubusercontent.com/RetroPie/retropie-splashscreens/master/mushberry/Mushberry_Splashscreen_HD.png" width="250"></td> 
+  <td><img src="https://raw.githubusercontent.com/RetroPie/retropie-splashscreens/master/mushberrytendo/Musberrytendo.png" width="250"></td> 
+  </tr>
+</table>
+
+<table style="width:100%">
+<tr>
+  <th>mushberryTwo</td>
+  <th>mysplashscreen</td>
+  <th>old-school-lcd</td>
+</tr>
+<tr>
+  <td><img src="https://raw.githubusercontent.com/RetroPie/retropie-splashscreens/master/mushberryTwo/splashscreen-mushberry-2.png" width="250"></td> 
+  <td><img src="https://raw.githubusercontent.com/RetroPie/retropie-splashscreens/master/mysplashscreen/splash.png" width="250"></td> 
+  <td><img src="https://raw.githubusercontent.com/RetroPie/retropie-splashscreens/master/old-school-lcd/old-school-lcd.png" width="250"></td> 
+  </tr>
+</table>
+
+<table style="width:100%">
+<tr>
+  <th>oldschool</td>
+  <th>oldschoolretropie</td>
+  <th>piinvaders</td>
+</tr>
+<tr>
+  <td><img src="https://raw.githubusercontent.com/RetroPie/retropie-splashscreens/master/oldschool/retropie.png" width="250"></td> 
+  <td><img src="https://raw.githubusercontent.com/RetroPie/retropie-splashscreens/master/oldschoolretropie/splash1.png" width="250"></td> 
+  <td><img src="https://raw.githubusercontent.com/RetroPie/retropie-splashscreens/master/piinvaders/PieInvaders.png" width="250"></td> 
+  </tr>
+</table>
+
+
+
+
 <img src="https://raw.githubusercontent.com/RetroPie/retropie-splashscreens/master/piulator/piulatorSplash.png" width="250">
 <img src="https://raw.githubusercontent.com/RetroPie/retropie-splashscreens/master/pixelated-lcd/retro_pie_gb.png" width="250">
 <img src="https://raw.githubusercontent.com/RetroPie/retropie-splashscreens/master/pixelated-white/retro_pie_colour.png" width="250">
