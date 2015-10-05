@@ -2,10 +2,20 @@ Welcome to the retropie-splashscreens wiki!
 
 This shows all the splashscreens available in order:
 
-<img src="https://raw.githubusercontent.com/RetroPie/retropie-splashscreens/master/8-bit-dragonberry/8bit-dragonberry.png" width="250">
-<img src="https://raw.githubusercontent.com/RetroPie/retropie-splashscreens/master/8-bit-mushwhite/8bitmushwhite.png" width="250">
-<img src="https://raw.githubusercontent.com/RetroPie/retropie-splashscreens/master/arcade-station/arcade-station.png" width="250">
-<img src="https://raw.githubusercontent.com/RetroPie/retropie-splashscreens/master/blurryblueretropie/splashscreen.png" width="250">
+<table style="width:100%">
+<tr>
+  <th>8-bit-dragonberry</td>
+  <th>8-bit-mushwhite</td>
+  <th>arcade-station</td>
+  <th>blurryblueretropie</td>
+</tr>
+<tr>
+  <td><img src="https://raw.githubusercontent.com/RetroPie/retropie-splashscreens/master/8-bit-dragonberry/8bit-dragonberry.png" width="250"></td> 
+  <td><img src="https://raw.githubusercontent.com/RetroPie/retropie-splashscreens/master/8-bit-mushwhite/8bitmushwhite.png" width="250"></td> 
+  <td><img src="https://raw.githubusercontent.com/RetroPie/retropie-splashscreens/master/arcade-station/arcade-station.png" width="250"></td> 
+  <td><img src="https://raw.githubusercontent.com/RetroPie/retropie-splashscreens/master/blurryblueretropie/splashscreen.png" width="250"></td>
+  </tr>
+</table>
 <img src="https://raw.githubusercontent.com/RetroPie/retropie-splashscreens/master/bmoface/bmoface.jpg" width="250">
 <img src="https://raw.githubusercontent.com/RetroPie/retropie-splashscreens/master/bullet-bill/shawnsplashscreen.png" width="250">
 <img src="https://raw.githubusercontent.com/RetroPie/retropie-splashscreens/master/console-stripe/consolestripe3.png" width="250">
