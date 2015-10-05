@@ -16,9 +16,20 @@ This shows all the splashscreens available in order:
   <td><img src="https://raw.githubusercontent.com/RetroPie/retropie-splashscreens/master/blurryblueretropie/splashscreen.png" width="250"></td>
   </tr>
 </table>
-<img src="https://raw.githubusercontent.com/RetroPie/retropie-splashscreens/master/bmoface/bmoface.jpg" width="250">
-<img src="https://raw.githubusercontent.com/RetroPie/retropie-splashscreens/master/bullet-bill/shawnsplashscreen.png" width="250">
-<img src="https://raw.githubusercontent.com/RetroPie/retropie-splashscreens/master/console-stripe/consolestripe3.png" width="250">
+
+<table style="width:100%">
+<tr>
+  <th>bmoface</td>
+  <th>bullet-bill</td>
+  <th>console-stripe</td>
+</tr>
+<tr>
+  <td><img src="https://raw.githubusercontent.com/RetroPie/retropie-splashscreens/master/bmoface/bmoface.jpg" width="250"></td> 
+  <td><img src="https://raw.githubusercontent.com/RetroPie/retropie-splashscreens/master/bullet-bill/shawnsplashscreen.png" width="250"></td> 
+  <td><img src="https://raw.githubusercontent.com/RetroPie/retropie-splashscreens/master/console-stripe/consolestripe3.png" width="250"></td> 
+  </tr>
+</table>
+
 <img src="https://raw.githubusercontent.com/RetroPie/retropie-splashscreens/master/control-it/control_it.png" width="250">
 <img src="https://raw.githubusercontent.com/RetroPie/retropie-splashscreens/master/controller/retroPie_splashscreen_8.png" width="250">
 <img src="https://raw.githubusercontent.com/RetroPie/retropie-splashscreens/master/dark-grey/splash-greydrkgrey-roquen.png" width="250">
