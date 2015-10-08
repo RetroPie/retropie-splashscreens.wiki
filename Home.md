@@ -238,11 +238,22 @@ This shows all the splashscreens available in order of folder name:
 
 <table style="width:100%">
 <tr>
+  <th>turtlepi-blue</td>
+  <th>turtlepi-green</td>
   <th>ultranes</td>
+</tr>
+<tr>
+  <td><img src="https://raw.githubusercontent.com/RetroPie/retropie-splashscreens/master/turtlepi-blue/turtlepi-boot.png" width="250"></td> 
+  <td><img src="https://raw.githubusercontent.com/RetroPie/retropie-splashscreens/master/turtlepi-green/turtlepi-boot.png" width="250"></td> 
+  <td><img src="https://raw.githubusercontent.com/RetroPie/retropie-splashscreens/master/ultranes/Ultra-Nes.jpg" width="250"></td> 
+  </tr>
+</table>
+
+<table style="width:100%">
+<tr>
   <th>wireframe</td>
 </tr>
 <tr>
-  <td><img src="https://raw.githubusercontent.com/RetroPie/retropie-splashscreens/master/ultranes/Ultra-Nes.jpg" width="250"></td> 
   <td><img src="https://raw.githubusercontent.com/RetroPie/retropie-splashscreens/master/wireframe/wireframe.jpg" width="250"></td> 
   </tr>
 </table>
